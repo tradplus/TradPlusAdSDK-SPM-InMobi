@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.20.1")
+            .upToNextMinor(from: "15.21.0")
         ),
         .package(
             url: "https://github.com/InMobi/InMobiSDK-Swift-Package.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPInMobiAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-InMobi/releases/download/15.20.1/TPInMobiAdapter-15.20.1.xcframework.zip",
-            checksum: "b618cc8a24a9ec68feebd85124ef64dba68dd45821bf7bbc0e497dd63c568c07"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-InMobi/releases/download/15.21.0/TPInMobiAdapter-15.21.0.xcframework.zip",
+            checksum: "29110210aa756ddcc6eb2149946a9969d7d62a596c4e2997e027b507b718dfbc"
         ),
     ]
 )
